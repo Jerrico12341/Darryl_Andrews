@@ -297,6 +297,11 @@ button:focus-visible {
   letter-spacing: 0.11em;
 }
 
+.visual-topline span {
+  font-size: inherit;
+  text-transform: uppercase;
+}
+
 .visual-caption {
   border-top: 1px solid rgba(205, 211, 199, 0.12);
   color: #bdc3b9;
@@ -538,12 +543,11 @@ button:focus-visible {
 
 .timeline-marker {
   position: absolute;
-  top: 5px;
+  top: 0;
   left: 0;
-  width: 7px;
-  height: 7px;
-  border: 1px solid var(--portfolio-outline);
-  border-radius: 50%;
+  color: #777648;
+  font-size: 0.98rem;
+  line-height: 1.5;
 }
 
 .timeline-content h3 {
@@ -709,7 +713,7 @@ button:focus-visible {
   max-width: 490px;
   margin: 16px 0 0;
   color: #b7c0b9;
-  font-size: 0.82rem;
+  font-size: .95rem;
   line-height: 1.8;
 }
 
@@ -719,7 +723,24 @@ button:focus-visible {
   padding: 14px 0 14px 22px;
   border-left: 1px solid var(--portfolio-outline);
   color: #d6c9f0;
-  font-size: 0.72rem;
+  font-size: .85rem;
+}
+
+.contact-availability a {
+  color: inherit;
+  transition: color 180ms ease;
+}
+
+.contact-availability a:hover,
+.contact-availability a:focus-visible {
+  color: #d3d0a6;
+}
+
+.contact-location {
+  display: block;
+  margin-top: 6px;
+  color: #b7c0b9;
+  font-size: 0.68rem;
 }
 
 .portfolio-footer {

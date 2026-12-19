@@ -55,7 +55,7 @@ export default function Home() {
 
           <Reveal className="hero-visual" delay={120}>
             <div className="visual-topline">
-              <span>My passion</span>
+              <span>MY PASSION</span>
               <span>BUILT FOR THE LONG RUN</span>
             </div>
             <MotorcycleIllustration />
@@ -75,7 +75,7 @@ export default function Home() {
       <section id="about" className="portfolio-section about-section">
         <div className="portfolio-container about-grid">
           <Reveal className="section-heading">
-            <p className="eyebrow">01 / About</p>
+            <p className="eyebrow">About</p>
             <h2>Built on experience. Driven by readiness.</h2>
           </Reveal>
           <Reveal className="about-copy" delay={100}>
@@ -102,7 +102,7 @@ export default function Home() {
         <div className="portfolio-container">
           <Reveal className="section-heading section-heading-row">
             <div>
-              <p className="eyebrow">02 / Capabilities</p>
+              <p className="eyebrow">Capabilities</p>
               <h2>Keep every part of the operation in motion.</h2>
             </div>
             <p className="section-note">
@@ -154,7 +154,7 @@ export default function Home() {
       <section id="experience" className="portfolio-section experience-section">
         <div className="portfolio-container experience-grid">
           <Reveal className="section-heading experience-intro">
-            <p className="eyebrow">03 / Experience</p>
+            <p className="eyebrow">Experience</p>
             <h2>A career shaped by service and skill.</h2>
             <p className="section-note">
               From the shop floor to the maintenance office, each role built
@@ -169,7 +169,7 @@ export default function Home() {
             <Reveal className="timeline-item">
               <div className="timeline-date">OCT 2021 — PRESENT</div>
               <div className="timeline-content">
-                <span className="timeline-marker" />
+                <span className="timeline-marker" aria-hidden="true">&#9786;</span>
                 <h3>Maintenance Administrative &amp; Supply Technician</h3>
                 <p className="timeline-org">ECS-67 · Maintenance operations</p>
                 <ul>
@@ -191,7 +191,7 @@ export default function Home() {
             <Reveal className="timeline-item" delay={80}>
               <div className="timeline-date">JUN 2021 — OCT 2024</div>
               <div className="timeline-content">
-                <span className="timeline-marker" />
+                <span className="timeline-marker" aria-hidden="true">&#9786;</span>
                 <h3>Automated Logistical Specialist</h3>
                 <p className="timeline-org">U.S. Army Reserve</p>
                 <ul>
@@ -209,7 +209,7 @@ export default function Home() {
             <Reveal className="timeline-item" delay={160}>
               <div className="timeline-date">OCT 2019 — OCT 2021</div>
               <div className="timeline-content">
-                <span className="timeline-marker" />
+                <span className="timeline-marker" aria-hidden="true">&#9786;</span>
                 <h3>Heavy Mobile Equipment Repairer</h3>
                 <p className="timeline-org">ECS-67 · Equipment maintenance</p>
                 <ul>
@@ -226,7 +226,7 @@ export default function Home() {
             <Reveal className="timeline-item" delay={240}>
               <div className="timeline-date">MAR 2005 — AUG 2016</div>
               <div className="timeline-content">
-                <span className="timeline-marker" />
+                <span className="timeline-marker" aria-hidden="true">&#9786;</span>
                 <h3>Petroleum Supply Specialist</h3>
                 <p className="timeline-org">U.S. Army</p>
                 <ul>
@@ -248,7 +248,7 @@ export default function Home() {
       <section id="credentials" className="portfolio-section credentials-section">
         <div className="portfolio-container credentials-grid">
           <Reveal className="section-heading">
-            <p className="eyebrow">04 / Credentials</p>
+            <p className="eyebrow">Credentials</p>
             <h2>Always learning. Proud to serve.</h2>
           </Reveal>
           <Reveal className="credentials-content" delay={100}>
@@ -287,15 +287,18 @@ export default function Home() {
         <div className="portfolio-container">
           <Reveal className="contact-card">
             <div>
-              <p className="eyebrow">05 / Next assignment</p>
+              <p className="eyebrow">New Experiences</p>
               <h2>Ready to keep the mission moving?</h2>
               <p>
-                I&apos;m open to full-time, permanent opportunities in
-                maintenance, supply, and logistics.
+                I&apos;m branching out to new adventures. Open to new experiences 
+                in the Web Development field. 
               </p>
             </div>
             <p className="contact-availability">
-              Professional contact details available on request.
+              <a href="mailto:Jerrico12341@gmail.com">
+                Jerrico12341@gmail.com
+              </a>
+              <span className="contact-location">Elroy, WI 53929</span>
             </p>
           </Reveal>
         </div>
