@@ -38,11 +38,6 @@ next-env.d.ts
 /playwright-report/
 /playwright/.cache/
 /tsconfig.tsbuildinfo/
-/claude.md/
-/decisions.md/
-/spec.md/
-/remove-api-key.png/
-/set-api-key.png/
 
 .prettierignore
 .prettierrc.json

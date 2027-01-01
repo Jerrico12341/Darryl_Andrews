@@ -46,8 +46,8 @@
 
 - **Date:** 2027-01-01
 - **Decision:** Lead with frontend skills and projects from the updated résumé
-  (`src/assets/darryl-Resume.pdf`), presenting maintenance and logistics roles
+  (`public/darryl-andrews-resume.pdf`), presenting maintenance and logistics roles
   as supporting experience.
 - **Reason:** The updated résumé targets a frontend developer apprenticeship.
-- **Consequences:** The résumé is served from
-  `public/darryl-andrews-resume.pdf`; update both copies when it changes.
+- **Consequences:** The résumé is served from that file, which is the only
+  copy; replace it when the résumé changes.
