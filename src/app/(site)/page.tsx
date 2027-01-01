@@ -49,7 +49,11 @@ const projects: {
     title: "Freelance Work",
     description: "Commissioned freelance projects. None are currently live.",
     highlights: [
-      "D&F Andrews: responsive business website with HTML, CSS, and JavaScript, including form validation",
+      {
+        name: "D&F Andrews",
+        href: "https://github.com/Jerrico12341/D-FAndrews",
+        detail: "responsive business website with HTML, CSS, and JavaScript, including form validation",
+      },
       {
         name: "Barber Shop",
         href: "https://github.com/Jerrico12341/Barber-Shop-Website",
@@ -60,7 +64,11 @@ const projects: {
         href: "https://github.com/Jerrico12341/CoffeeBeanPage",
         detail: "built with React",
       },
-      "ECS-67 Safety: built with JavaScript",
+      {
+        name: "ECS-67 Safety",
+        href: "https://github.com/Jerrico12341/ECS-67-Safety",
+        detail: "built with JavaScript",
+      },
     ],
     skills: [],
   },
