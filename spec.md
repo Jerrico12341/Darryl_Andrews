@@ -2,17 +2,20 @@
 
 ## Overview
 
-A responsive, single-page personal portfolio for Darryl Andrews, presenting
-maintenance administration, equipment repair, supply, and logistics experience.
+A responsive, single-page personal portfolio for Darryl Andrews, a frontend
+developer apprentice with a maintenance, supply, and logistics background.
 The visual direction is inspired by motorcycles and mechanical field notes.
 
 ## Portfolio content
 
 - Professional introduction and career highlights.
-- Maintenance, supply, coordination, and readiness capabilities.
+- Technical skills: languages, frameworks and AI tools, systems, and core
+  competencies.
+- Projects listed on the résumé.
+- Downloadable résumé PDF.
 - Chronological work experience based on the provided résumé.
-- Training, education, and selected military awards.
-- A contact section for full-time, permanent opportunities.
+- Certifications, training, education, and military awards.
+- A contact section for frontend apprenticeship opportunities.
 - Original motorcycle vector artwork; no third-party imagery required.
 
 ## Experience and motion

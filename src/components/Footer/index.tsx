@@ -8,7 +8,7 @@ const Footer = () => {
           <span className="brand-mark">DA</span>
           <span className="brand-name">Darryl Andrews</span>
         </a>
-        <p>Maintenance · Supply · Logistics</p>
+        <p>Frontend Developer Apprentice</p>
         <a className="footer-top" href="#top">
           Back to top <span aria-hidden="true">↑</span>
         </a>

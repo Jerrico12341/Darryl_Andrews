@@ -41,3 +41,13 @@
   portfolio lightweight and self-contained.
 - **Guidance:** Honor `prefers-reduced-motion` and leave content visible if
   reveal observation is unavailable.
+
+## D-006: Position the portfolio for frontend development
+
+- **Date:** 2027-01-01
+- **Decision:** Lead with frontend skills and projects from the updated résumé
+  (`src/assets/darryl-Resume.pdf`), presenting maintenance and logistics roles
+  as supporting experience.
+- **Reason:** The updated résumé targets a frontend developer apprenticeship.
+- **Consequences:** The résumé is served from
+  `public/darryl-andrews-resume.pdf`; update both copies when it changes.

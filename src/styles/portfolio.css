@@ -471,6 +471,33 @@ button:focus-visible {
   line-height: 1.8;
 }
 
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.capability-card .detail-list {
+  margin-top: 16px;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skill-tags li {
+  padding: 5px 9px;
+  border: 1px solid var(--portfolio-line);
+  border-radius: 999px;
+  color: #d0d5cd;
+  font-size: 0.66rem;
+}
+
 .card-line {
   position: absolute;
   right: 20px;
@@ -564,7 +591,7 @@ button:focus-visible {
   font-size: 0.7rem;
 }
 
-.timeline-content ul {
+.detail-list {
   display: grid;
   gap: 7px;
   margin: 0;
@@ -575,12 +602,22 @@ button:focus-visible {
   list-style: none;
 }
 
-.timeline-content li {
+.detail-list li {
   position: relative;
   padding-left: 13px;
 }
 
-.timeline-content li::before {
+.detail-list a {
+  color: #d0cea5;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.detail-list a:hover {
+  color: #fff;
+}
+
+.detail-list li::before {
   position: absolute;
   top: 0.68em;
   left: 0;
@@ -727,6 +764,8 @@ button:focus-visible {
 }
 
 .contact-availability a {
+  display: block;
+  margin-bottom: 8px;
   color: inherit;
   transition: color 180ms ease;
 }
@@ -885,6 +924,10 @@ button:focus-visible {
     visibility: visible;
     opacity: 1;
     transform: translateY(0);
+    transition:
+      opacity 180ms ease,
+      transform 180ms ease,
+      visibility 0s;
   }
 
   .portfolio-nav > a {
@@ -957,7 +1000,8 @@ button:focus-visible {
 
   .about-grid,
   .credentials-grid,
-  .experience-grid {
+  .experience-grid,
+  .project-grid {
     grid-template-columns: 1fr;
     gap: 28px;
   }

@@ -30,7 +30,8 @@ const Header = () => {
           aria-label="Main navigation"
         >
           <a href="#about" onClick={() => setNavigationOpen(false)}>About</a>
-          <a href="#capabilities" onClick={() => setNavigationOpen(false)}>Capabilities</a>
+          <a href="#skills" onClick={() => setNavigationOpen(false)}>Skills</a>
+          <a href="#projects" onClick={() => setNavigationOpen(false)}>Projects</a>
           <a href="#experience" onClick={() => setNavigationOpen(false)}>Experience</a>
           <a href="#credentials" onClick={() => setNavigationOpen(false)}>Credentials</a>
           <a className="nav-contact" href="#contact" onClick={() => setNavigationOpen(false)}>

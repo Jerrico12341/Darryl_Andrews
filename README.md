@@ -1,7 +1,7 @@
 # Darryl Andrews Portfolio
 
-A responsive, motorcycle-inspired portfolio highlighting maintenance
-administration, equipment repair, supply, and logistics experience.
+A responsive, motorcycle-inspired portfolio presenting Darryl Andrews as a
+frontend developer apprentice, backed by maintenance and logistics experience.
 
 ## Getting started
 

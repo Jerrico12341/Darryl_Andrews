@@ -5,12 +5,12 @@ test('home page loads with a real title and main heading', async ({ page }) => {
   await page.goto('/');
 
   await expect(page).toHaveTitle(
-    'Darryl Andrews | Maintenance, Supply & Logistics',
+    'Darryl Andrews | Frontend Developer Apprentice',
   );
   await expect(
     page.getByRole('heading', {
       level: 1,
-      name: /Equipment ready\..*Missions moving\./,
+      name: /Built with care\..*Ready to ship\./,
     }),
   ).toBeVisible();
 });
@@ -23,12 +23,17 @@ test('every navigation link opens its matching section', async ({
     {
       link: 'About',
       hash: 'about',
-      heading: 'Built on experience. Driven by readiness.',
+      heading: 'From fixing equipment to building interfaces.',
     },
     {
-      link: 'Capabilities',
-      hash: 'capabilities',
-      heading: 'Keep every part of the operation in motion.',
+      link: 'Skills',
+      hash: 'skills',
+      heading: 'A frontend toolkit, backed by real-world discipline.',
+    },
+    {
+      link: 'Projects',
+      hash: 'projects',
+      heading: 'Putting the skills to work.',
     },
     {
       link: 'Experience',
@@ -43,7 +48,7 @@ test('every navigation link opens its matching section', async ({
     {
       link: 'Get in touch',
       hash: 'contact',
-      heading: 'Ready to keep the mission moving?',
+      heading: "Let's build something reliable.",
     },
   ];
 
@@ -80,24 +85,19 @@ test('homepage section links open their matching sections', async ({
 }) => {
   const destinations = [
     {
-      link: 'Explore my experience',
-      hash: 'experience',
-      heading: 'A career shaped by service and skill.',
-    },
-    {
-      link: 'Get in touch',
-      hash: 'contact',
-      heading: 'Ready to keep the mission moving?',
+      link: 'View my projects',
+      hash: 'projects',
+      heading: 'Putting the skills to work.',
     },
     {
       link: 'Scroll to explore',
       hash: 'about',
-      heading: 'Built on experience. Driven by readiness.',
+      heading: 'From fixing equipment to building interfaces.',
     },
     {
       link: 'Discuss an opportunity',
       hash: 'contact',
-      heading: 'Ready to keep the mission moving?',
+      heading: "Let's build something reliable.",
     },
   ];
 
@@ -163,7 +163,7 @@ test('home page has no browser console errors', async ({ page }) => {
   await expect(
     page.getByRole('heading', {
       level: 1,
-      name: /Equipment ready\..*Missions moving\./,
+      name: /Built with care\..*Ready to ship\./,
     }),
   ).toBeVisible();
 
