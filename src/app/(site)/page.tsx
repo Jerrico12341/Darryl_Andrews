@@ -264,6 +264,14 @@ export default function Home() {
             <div>
               <p className="eyebrow">Projects</p>
               <h2>Putting the skills to work.</h2>
+              <p className="mt-6 max-w-xl border-l-2 border-[#777648] pl-4 text-sm leading-relaxed text-[#b9c1ba]">
+                <strong className="text-[#e8e9e2]">
+                  Budget-minded on every project.
+                </strong>{" "}
+                I manage a $25,000 monthly operational budget in my current
+                role, and I bring that same discipline to keeping projects
+                within budget.
+              </p>
             </div>
             <a className="text-link" href="https://github.com/Jerrico12341">
               See my code on GitHub <span aria-hidden="true">↗</span>
